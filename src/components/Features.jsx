@@ -5,7 +5,7 @@ const Features = () => {
     <>
       <section className="feature feature-left">
         <div className="feature-image">
-          <video autoPlay loop muted playsInline width="806" height="630">
+          <video autoPlay loop muted playsInline width="500" height="400">
             <source src="/Screen%20Recording%202025-10-27%20203133.mp4" type="video/mp4" />
           </video>
         </div>
@@ -17,12 +17,15 @@ const Features = () => {
             in chat your way.
           </p>
         </div>
+        <div className="got-character">
+          <img src="/breanne.png" alt="Brienne of Tarth" />
+        </div>
       </section>
 
       <section className="feature feature-right">
         <div className="feature-image">
-          <video autoPlay loop muted playsInline width="806" height="630">
-            <source src="/Screen%20Recording%202025-10-27%20203133.mp4" type="video/mp4" />
+          <video autoPlay loop muted playsInline width="500" height="400">
+            <source src="/second_vid.mp4" type="video/mp4" />
           </video>
         </div>
         <div className="feature-content">
@@ -32,12 +35,15 @@ const Features = () => {
             friends while playing a game, watching shows, looking at photos, or idk doing homework or something.
           </p>
         </div>
+        <div className="got-character">
+          <img src="/Daneares.png" alt="Daenerys Targaryen" />
+        </div>
       </section>
 
       <section className="feature feature-left">
         <div className="feature-image">
-          <video autoPlay loop muted playsInline width="806" height="630">
-            <source src="/Screen%20Recording%202025-10-27%20203133.mp4" type="video/mp4" />
+          <video autoPlay loop muted playsInline width="500" height="400">
+            <source src="/Third.mp4" type="video/mp4" />
           </video>
         </div>
         <div className="feature-content">
@@ -47,12 +53,15 @@ const Features = () => {
             party chat lasts before, during, and after your game session.
           </p>
         </div>
+        <div className="got-character">
+          <img src="/jon.png" alt="Jon Snow" />
+        </div>
       </section>
 
       <section className="feature feature-right">
         <div className="feature-image">
-          <video autoPlay loop muted playsInline width="806" height="630">
-            <source src="/Screen%20Recording%202025-10-27%20203133.mp4" type="video/mp4" />
+          <video autoPlay loop muted playsInline width="500" height="400">
+            <source src="/fourth.mp4" type="video/mp4" />
           </video>
         </div>
         <div className="feature-content">
@@ -62,11 +71,14 @@ const Features = () => {
             or characters your friends are playing and directly join up.
           </p>
         </div>
+        <div className="got-character">
+          <img src="/Tyrion.png" alt="Tyrion Lannister" />
+        </div>
       </section>
 
       <section className="feature feature-left">
         <div className="feature-image">
-          <video autoPlay loop muted playsInline width="806" height="630">
+          <video autoPlay loop muted playsInline width="500" height="400">
             <source src="/Screen%20Recording%202025-10-27%20203133.mp4" type="video/mp4" />
           </video>
         </div>
@@ -77,12 +89,15 @@ const Features = () => {
             Seamlessly text, call, video chat, and play games, all in one group chat.
           </p>
         </div>
+        <div className="got-character">
+          <img src="/breanne.png" alt="Brienne of Tarth" />
+        </div>
       </section>
 
       <section className="feature feature-right">
         <div className="feature-image">
-          <video autoPlay loop muted playsInline width="806" height="630">
-            <source src="/Screen%20Recording%202025-10-27%20203133.mp4" type="video/mp4" />
+          <video autoPlay loop muted playsInline width="500" height="400">
+            <source src="/last.mp4" type="video/mp4" />
           </video>
         </div>
         <div className="feature-content">
@@ -91,6 +106,9 @@ const Features = () => {
             On your PC, phone, or console, you can still hang out on Discord. Easily switch between devices 
             and use tools to manage multiple group chats with friends.
           </p>
+        </div>
+        <div className="got-character">
+          <img src="/Daneares.png" alt="Daenerys Targaryen" />
         </div>
       </section>
     </>
